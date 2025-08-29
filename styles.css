@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Sen:wght@400..800&family=Send+Flowers&display=swap");
+
+* {
+  margin: 0;
+}
+
+body {
+  background-color: #f4dfe8;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+h1 {
+  font-family: "Send Flowers", cursive;
+  color: rgb(232, 74, 74);
+}
+
+h2,
+h4 {
+  font-family: "Sen", sans-serif;
+  color: rgb(232, 74, 74);
+  text-align: center;
+  margin: 1em;
+}
+
+.clickable-img {
+  background-image: url("/img/portada.webp");
+  height: 12em;
+  width: 12em;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  border-radius: 5%;
+  transition: transform 300ms ease;
+  border: none;
+  justify-self: center;
+}
+
+.clickable-img:hover {
+  transform: scale(1.05);
+}
+
+.div-stickers {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+}
+
+.sticker-img {
+  height: 10em;
+  width: 10em;
+  border-radius: 50%;
+}
+
+input {
+  width: 40%;
+  padding: 0.8em 1em;
+  border: 2px solid transparent;
+  border-radius: 10%;
+  background: linear-gradient(135deg, #ffe6f9, #e6f0ff);
+  outline: none;
+  transition: all 0.3s ease;
+  margin: 0.8em;
+  color: purple;
+  font-size: medium;
+  text-align: center;
+}
+
+.item-sticker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* input:focus {
+
+  box-shadow: 0 0 12px #ffb6fc, 0 0 20px #ffd700;
+  background: linear-gradient(135deg, #fff0fb, #ecf8ff);
+} */
