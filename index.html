@@ -10,31 +10,53 @@
     <h1>Condiciones✨</h1>
     <section>
       <h2>Haz click en la imagen</h2>
-      <div class="clickable-img"></div>
+      <div
+        class="clickable-img"
+        onclick="
+    let redBorder = document.querySelector('.clickable-img ')
+    if(redBorder.style.border === '2px dotted red'){
+        redBorder.style.border = 'none'
+    } else {
+        redBorder.style.border = '2px dotted red'
+    }
+      "
+      ></div>
     </section>
     <section>
       <h2>¿Cuántos stickers quieres?</h2>
       <div class="div-stickers">
         <div class="item-sticker">
           <img src="img/image1.webp" alt="" class="sticker-img" />
-          <input type="text" />
+          <input type="text" id="stickerInput1" />
         </div>
         <div class="item-sticker">
           <img src="img/image2.webp" alt="" class="sticker-img" />
-          <input type="text" />
+          <input type="text" id="stickerInput2" />
         </div>
         <div class="item-sticker">
           <img src="img/image3.webp" alt="" class="sticker-img" />
-          <input type="text" />
+          <input type="text" id="stickerInput3" />
         </div>
       </div>
       <h4 id="textSticker"></h4>
-      <section>
-        <h2>Ingresa la contraseña</h2>
-        <input type="number" min="1" max="9" />
-        <input type="number" min="1" max="9" />
-        <input type="number" min="1" max="9" />
-      </section>
     </section>
+    <!-- <section>
+      <h2>Ingresa la contraseña</h2>
+      <input type="number" min="1" max="9" />
+      <input type="number" min="1" max="9" />
+      <input type="number" min="1" max="9" />
+    </section> -->
   </body>
+
+  <script>
+    let input1 = Number(document.getElementById("stickerInput1").value);
+    let input2 = Number(document.getElementById("stickerInput2").value);
+    let input3 = Number(document.getElementById("stickerInput3").value);
+
+    let totalStickers = input1 + input2 + input3;
+    let message = document.getElementById("textSticker");
+    totalStickers < 10
+      ? (message.innerHTML = "Llevas " + totalStickers + " stickers")
+      : (message.innerHTML = "Llevas demasiados stickers");
+  </script>
 </html>
