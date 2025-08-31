@@ -8,7 +8,7 @@
   </head>
   <body>
     <h1>Condiciones✨</h1>
-    <section>
+    <section class="section">
       <h2>Haz click en la imagen</h2>
       <div
         class="clickable-img"
@@ -22,7 +22,7 @@
       "
       ></div>
     </section>
-    <section class="sticker-section">
+    <section class="section">
       <h2>¿Cuántos stickers quieres?</h2>
       <div class="div-stickers">
         <div class="item-sticker">
@@ -39,7 +39,7 @@
         </div>
       </div>
       <button
-      onclick="
+        onclick="
           let input1 = Number(document.getElementById('stickerInput1').value);
     let input2 = Number(document.getElementById('stickerInput2').value);
     let input3 = Number(document.getElementById('stickerInput3').value);
@@ -49,15 +49,20 @@
     totalStickers < 10
       ? (message.innerHTML = 'Llevas ' + totalStickers + ' stickers')
       : (message.innerHTML = '¡Llevas demasiados stickers!');
-      ">Verificar</button>
+      "
+      >
+        Verificar
+      </button>
       <h4 id="textSticker"></h4>
     </section>
-    <!-- <section>
+    <section class="section">
       <h2>Ingresa la contraseña</h2>
-      <input type="number" min="1" max="9" />
-      <input type="number" min="1" max="9" />
-      <input type="number" min="1" max="9" />
-    </section> -->
+      <div>
+        <input type="number" min="1" max="9" />
+        <input type="number" min="1" max="9" />
+        <input type="number" min="1" max="9" />
+      </div>
+    </section>
+    <footer>BARBARA SAGREDO - 2025 ©</footer>
   </body>
-
 </html>
