@@ -22,7 +22,6 @@ h2,
 h4 {
   font-family: "Sen", sans-serif;
   color: rgb(232, 74, 74);
-  /* text-align: center; */
   margin: 0.8em;
 }
 
@@ -53,7 +52,6 @@ h4 {
 .div-stickers {
   display: flex;
   flex-direction: row;
-  /* text-align: center; */
 }
 
 .sticker-img {
@@ -87,11 +85,7 @@ button {
   padding: 0.4em 1em;
   border: 1px solid transparent;
   border-radius: 10%;
-  /* background: linear-gradient(135deg, #ffe6f9, #e6f0ff); */
-  /* outline: none; */
-  /* transition: all 0.3s ease; */
   background-color:  rgb(232, 74, 74);
-  /* margin: 0.6em; */
   margin-top: 0.6em;
 
   color: white;
