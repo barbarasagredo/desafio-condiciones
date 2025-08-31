@@ -22,7 +22,7 @@
       "
       ></div>
     </section>
-    <section>
+    <section class="sticker-section">
       <h2>¿Cuántos stickers quieres?</h2>
       <div class="div-stickers">
         <div class="item-sticker">
@@ -38,6 +38,18 @@
           <input type="text" id="stickerInput3" />
         </div>
       </div>
+      <button
+      onclick="
+          let input1 = Number(document.getElementById('stickerInput1').value);
+    let input2 = Number(document.getElementById('stickerInput2').value);
+    let input3 = Number(document.getElementById('stickerInput3').value);
+
+    let totalStickers = input1 + input2 + input3;
+    let message = document.getElementById('textSticker');
+    totalStickers < 10
+      ? (message.innerHTML = 'Llevas ' + totalStickers + ' stickers')
+      : (message.innerHTML = '¡Llevas demasiados stickers!');
+      ">Verificar</button>
       <h4 id="textSticker"></h4>
     </section>
     <!-- <section>
@@ -48,15 +60,4 @@
     </section> -->
   </body>
 
-  <script>
-    let input1 = Number(document.getElementById("stickerInput1").value);
-    let input2 = Number(document.getElementById("stickerInput2").value);
-    let input3 = Number(document.getElementById("stickerInput3").value);
-
-    let totalStickers = input1 + input2 + input3;
-    let message = document.getElementById("textSticker");
-    totalStickers < 10
-      ? (message.innerHTML = "Llevas " + totalStickers + " stickers")
-      : (message.innerHTML = "Llevas demasiados stickers");
-  </script>
 </html>
