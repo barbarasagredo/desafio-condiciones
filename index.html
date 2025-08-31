@@ -9,7 +9,7 @@
   <body>
     <h1>Condiciones✨</h1>
     <section class="section">
-      <h2>Haz click en la imagen</h2>
+      <h3>Haz click en la imagen</h3>
       <div
         class="clickable-img"
         onclick="
@@ -23,18 +23,19 @@
       ></div>
     </section>
     <section class="section">
-      <h2>¿Cuántos stickers quieres?</h2>
+      <h3>¿Cuántos stickers quieres?</h3>
+      <p>Ingresa la cantidad de stickers que quieras</p>
       <div class="div-stickers">
         <div class="item-sticker">
-          <img src="img/image1.webp" alt="" class="sticker-img" />
+          <img src="img/image1.webp" alt="Imagen de Luna, el gato negro de Sailor Moon" class="sticker-img" />
           <input type="text" id="stickerInput1" />
         </div>
         <div class="item-sticker">
-          <img src="img/image2.webp" alt="" class="sticker-img" />
+          <img src="img/image2.webp" alt="Imagen de Sailor Marte sacando la lengua enojada" class="sticker-img" />
           <input type="text" id="stickerInput2" />
         </div>
         <div class="item-sticker">
-          <img src="img/image3.webp" alt="" class="sticker-img" />
+          <img src="img/image3.webp" alt="Sailor Moon levantando los dedos haciendo una señal" class="sticker-img" />
           <input type="text" id="stickerInput3" />
         </div>
       </div>
@@ -56,12 +57,35 @@
       <h4 id="textSticker"></h4>
     </section>
     <section class="section">
-      <h2>Ingresa la contraseña</h2>
+      <h3>Ingresa la contraseña</h3>
       <div>
-        <input type="number" min="1" max="9" />
-        <input type="number" min="1" max="9" />
-        <input type="number" min="1" max="9" />
+        <input type="number" min="1" max="9" id="inputPassword1" />
+        <input type="number" min="1" max="9" id="inputPassword2" />
+        <input type="number" min="1" max="9" id="inputPassword3" />
       </div>
+      <button
+        onclick="
+      let inputValue1 = document.getElementById('inputPassword1').value
+      let inputValue2 = document.getElementById('inputPassword2').value
+      let inputValue3 = document.getElementById('inputPassword3').value
+
+      let password =  inputValue1 + inputValue2 + inputValue3
+
+      let passNumber = Number(password)
+      let passwordMessage = document.getElementById('textPassword')
+
+      if(passNumber === 911){
+       passwordMessage.innerHTML = 'Contraseña 1 correcta ✔️'
+      }else if(passNumber === 714){
+        passwordMessage.innerHTML = 'Contraseña 2 correcta ✔️'
+      } else {
+       passwordMessage.innerHTML = 'Contraseña incorrecta ❌'
+      }
+      "
+      >
+        Ingresar
+      </button>
+      <h4 id="textPassword"></h4>
     </section>
     <footer>BARBARA SAGREDO - 2025 ©</footer>
   </body>
